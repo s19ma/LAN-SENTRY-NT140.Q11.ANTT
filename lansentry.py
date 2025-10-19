@@ -37,7 +37,7 @@ TRUSTED_GATEWAYS = {
 }
 TRUSTED_DHCP_SERVERS = set()   # can add IPs/MACs known to be valid DHCP servers
 TRUSTED_APS = {               # BSSID -> SSID considered authorized
-    # 'aa:bb:cc:dd:ee:ff': 'CorpWiFi'
+    'aa:bb:cc:dd:ee:ff': 'CorpWiFi'
 }
 
 # Thresholds
