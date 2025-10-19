@@ -1,0 +1,65 @@
+2025-10-19 21:53:54,035 INFO: [LanSentry] LanSentry starting...
+2025-10-19 21:53:55,479 INFO: [LanSentry] LanSentry stopping...
+2025-10-19 21:55:44,181 INFO: [LanSentry] LanSentry starting...
+2025-10-19 21:56:44,235 INFO: [LanSentry] Status summary: tracked IPs 2, APs 0
+2025-10-19 21:57:45,289 INFO: [LanSentry] Status summary: tracked IPs 2, APs 0
+2025-10-19 21:58:46,514 INFO: [LanSentry] Status summary: tracked IPs 2, APs 0
+2025-10-19 21:59:47,735 INFO: [LanSentry] Status summary: tracked IPs 2, APs 0
+2025-10-19 22:00:48,845 INFO: [LanSentry] Status summary: tracked IPs 2, APs 0
+2025-10-19 22:01:49,422 INFO: [LanSentry] Status summary: tracked IPs 2, APs 0
+2025-10-19 22:02:50,491 INFO: [LanSentry] Status summary: tracked IPs 2, APs 0
+2025-10-19 22:03:51,622 INFO: [LanSentry] Status summary: tracked IPs 2, APs 0
+2025-10-19 22:04:44,433 INFO: [LanSentry] LanSentry starting...
+2025-10-19 22:04:52,733 INFO: [LanSentry] Status summary: tracked IPs 2, APs 0
+2025-10-19 22:04:56,876 INFO: [LanSentry] LanSentry stopping...
+2025-10-19 22:05:53,871 INFO: [LanSentry] Status summary: tracked IPs 2, APs 0
+2025-10-19 22:06:54,905 INFO: [LanSentry] Status summary: tracked IPs 2, APs 0
+2025-10-19 22:06:56,142 INFO: [LanSentry] LanSentry starting...
+2025-10-19 22:07:06,955 INFO: [LanSentry] LanSentry stopping...
+2025-10-19 22:07:49,583 INFO: [LanSentry] LanSentry stopping...
+2025-10-19 22:08:02,023 INFO: [LanSentry] LanSentry starting...
+2025-10-19 22:08:08,380 INFO: [LanSentry] LanSentry stopping...
+2025-10-19 22:08:45,142 INFO: [LanSentry] LanSentry starting...
+2025-10-19 22:08:48,916 INFO: [LanSentry] LanSentry stopping...
+2025-10-19 22:13:55,424 INFO: [LanSentry] LanSentry starting...
+2025-10-19 22:14:00,853 INFO: [LanSentry] LanSentry stopping...
+2025-10-19 22:15:27,513 INFO: [LanSentry] LanSentry starting...
+2025-10-19 22:16:27,515 INFO: [LanSentry] Status summary: tracked IPs 3, APs 0
+2025-10-19 22:17:27,517 INFO: [LanSentry] Status summary: tracked IPs 4, APs 0
+2025-10-19 22:21:42,727 INFO: [LanSentry] Status summary: tracked IPs 6, APs 0
+2025-10-19 22:22:42,728 INFO: [LanSentry] Status summary: tracked IPs 6, APs 0
+2025-10-19 22:23:42,729 INFO: [LanSentry] Status summary: tracked IPs 6, APs 0
+2025-10-19 22:24:42,730 INFO: [LanSentry] Status summary: tracked IPs 6, APs 0
+2025-10-19 22:25:42,731 INFO: [LanSentry] Status summary: tracked IPs 6, APs 0
+2025-10-19 22:26:42,732 INFO: [LanSentry] Status summary: tracked IPs 6, APs 0
+2025-10-19 22:27:42,733 INFO: [LanSentry] Status summary: tracked IPs 6, APs 0
+2025-10-19 22:28:42,734 INFO: [LanSentry] Status summary: tracked IPs 6, APs 0
+2025-10-19 22:29:42,735 INFO: [LanSentry] Status summary: tracked IPs 6, APs 0
+2025-10-19 22:30:42,736 INFO: [LanSentry] Status summary: tracked IPs 10, APs 0
+2025-10-19 22:31:42,737 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:32:42,739 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:33:42,741 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:34:22,731 INFO: DHCP msg-type=2 client=aabbccddeeff server_ip=192.168.1.1 server_mac=00:11:22:33:44:55 options=['message-type', 'server_id', 'lease_time', 'subnet_mask', 'router']
+2025-10-19 22:34:22,732 INFO: DHCP msg-type=2 client=aabbccddeeff server_ip=10.0.0.5 server_mac=66:77:88:99:aa:bb options=['message-type', 'server_id', 'lease_time', 'subnet_mask', 'router']
+2025-10-19 22:34:22,732 WARNING: [LanSentry] DHCP spoofing suspected: multiple DHCP servers responded for client aabbccddeeff: {('10.0.0.5', '66:77:88:99:aa:bb'), ('192.168.1.1', '00:11:22:33:44:55')}
+2025-10-19 22:34:22,732 INFO: DHCP msg-type=5 client=aabbccddeeff server_ip=192.168.1.1 server_mac=00:11:22:33:44:55 options=['message-type', 'server_id', 'lease_time', 'subnet_mask', 'router']
+2025-10-19 22:34:22,732 WARNING: [LanSentry] DHCP spoofing suspected: multiple DHCP servers responded for client aabbccddeeff: {('10.0.0.5', '66:77:88:99:aa:bb'), ('192.168.1.1', '00:11:22:33:44:55')}
+2025-10-19 22:34:42,744 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:35:42,746 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:35:48,852 WARNING: [LanSentry] ARP conflict: IP 192.168.1.1 used to be 11:22:33:44:55:66, now aa:aa:aa:aa:aa:aa
+2025-10-19 22:35:48,853 WARNING: [LanSentry] ARP conflict: IP 192.168.1.100 used to be 00:aa:bb:cc:dd:01, now aa:aa:aa:aa:aa:aa
+2025-10-19 22:35:48,853 WARNING: [LanSentry] ARP conflict: IP 192.168.1.100 used to be aa:aa:aa:aa:aa:aa, now 22:33:44:55:66:77
+2025-10-19 22:36:42,747 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:37:32,744 WARNING: [LanSentry] ARP conflict: IP 192.168.1.1 used to be 11:22:33:44:55:66, now aa:aa:aa:aa:aa:aa
+2025-10-19 22:37:32,744 WARNING: [LanSentry] ARP conflict: IP 192.168.1.100 used to be 00:aa:bb:cc:dd:01, now aa:aa:aa:aa:aa:aa
+2025-10-19 22:37:32,744 WARNING: [LanSentry] ARP conflict: IP 192.168.1.100 used to be aa:aa:aa:aa:aa:aa, now 22:33:44:55:66:77
+2025-10-19 22:37:42,748 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:38:42,750 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:39:42,750 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:40:42,751 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:41:42,752 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:42:42,753 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:43:42,754 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:44:42,756 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:45:42,757 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
+2025-10-19 22:46:42,759 INFO: [LanSentry] Status summary: tracked IPs 11, APs 0
