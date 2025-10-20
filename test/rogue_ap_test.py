@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# rogue_ap_sim_testcall.py
+# rogue_ap_sim_test.py
 from scapy.all import RadioTap, Dot11, Dot11Beacon, Dot11Elt, wrpcap, rdpcap
 OUT_PCAP = "rogue_ap_test.pcap"
 
@@ -36,3 +36,4 @@ def try_call_detector():
 if __name__ == "__main__":
     make_test_pcap()
     # try_call_detector()
+
